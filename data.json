@@ -1,15 +1,15 @@
 {
   "_meta": {
-    "generated_at": "2026-12-02T04:28:20.965471Z",
+    "generated_at": "2026-12-03T09:02:13.270330Z",
     "ticker": "SDX.DE",
     "source": "FMP Free + yfinance + Google Trends"
   },
   "market": {
-    "price": 82.5,
-    "change_pct": -0.18,
+    "price": 84.1,
+    "change_pct": 1.94,
     "market_cap_bn": 0,
-    "year_high": 83.4,
-    "year_low": 81.75,
+    "year_high": 84.15,
+    "year_low": 81.85,
     "pe_ratio": 0
   },
   "profile": {
@@ -132,56 +132,56 @@
     {
       "name": "Rightmove",
       "ticker": "RMV.L",
-      "ev_ebitda": 13.5,
-      "pe_ratio": 18.3,
-      "fcf_yield": 5.12,
+      "ev_ebitda": 13.4,
+      "pe_ratio": 18.4,
+      "fcf_yield": 5.09,
       "ebitda_margin": 66.9,
       "rev_growth": 6.7,
-      "as_of": "2026-12-02",
+      "as_of": "2026-12-03",
       "source": "yfinance"
     },
     {
       "name": "Auto Trader",
       "ticker": "AUTO.L",
-      "ev_ebitda": 11.1,
-      "pe_ratio": 15.2,
-      "fcf_yield": 6.55,
+      "ev_ebitda": 11.2,
+      "pe_ratio": 15.9,
+      "fcf_yield": 6.44,
       "ebitda_margin": 65.1,
       "rev_growth": -1.4,
-      "as_of": "2026-12-02",
+      "as_of": "2026-12-03",
       "source": "yfinance"
     },
     {
       "name": "REA Group",
       "ticker": "REA.AX",
-      "ev_ebitda": 20.8,
-      "pe_ratio": 31.8,
-      "fcf_yield": 2.44,
+      "ev_ebitda": 21.0,
+      "pe_ratio": 31.7,
+      "fcf_yield": 2.45,
       "ebitda_margin": 50.1,
       "rev_growth": 0,
-      "as_of": "2026-12-02",
+      "as_of": "2026-12-03",
       "source": "yfinance"
     },
     {
       "name": "Hemnet",
       "ticker": "HEM.ST",
-      "ev_ebitda": 9.9,
-      "pe_ratio": 12.5,
-      "fcf_yield": 7.41,
+      "ev_ebitda": 10.0,
+      "pe_ratio": 13.4,
+      "fcf_yield": 7.33,
       "ebitda_margin": 41.3,
       "rev_growth": -17.8,
-      "as_of": "2026-12-02",
+      "as_of": "2026-12-03",
       "source": "yfinance"
     },
     {
       "name": "Vend Marketplaces",
       "ticker": "VEND.OL",
-      "ev_ebitda": 21.4,
-      "pe_ratio": 22.4,
-      "fcf_yield": 5.86,
+      "ev_ebitda": 21.5,
+      "pe_ratio": 22.6,
+      "fcf_yield": 5.81,
       "ebitda_margin": 32.7,
       "rev_growth": 2.9,
-      "as_of": "2026-12-02",
+      "as_of": "2026-12-03",
       "source": "yfinance"
     },
     {
@@ -192,7 +192,7 @@
       "fcf_yield": 5.0,
       "ebitda_margin": 62.5,
       "rev_growth": -13.1,
-      "as_of": "2026-12-02",
+      "as_of": "2026-12-03",
       "source": "intern (kpis)",
       "is_subject": true
     }
@@ -421,16 +421,16 @@
       "competitor",
       "ai_signal"
     ],
-    "stale_as_of": "2026-11-30T20:13:59.328922Z",
-    "_fetched_at": "2026-12-02T04:27:58.390878Z"
+    "stale_as_of": "2026-12-02T04:27:58.390878Z",
+    "_fetched_at": "2026-12-03T09:01:43.062633Z"
   },
   "macro": {
     "ecb_deposit_rate": 2.5,
-    "bund_10y": 3.31,
+    "bund_10y": 3.35,
     "mortgage_rate_10y": 3.82,
     "wacc_floor": 7.8,
     "wacc_implied": 9.2,
-    "as_of": "2026-12-02",
+    "as_of": "2026-12-03",
     "source": "EZB + Bundesbank SDMX API",
     "erp_used": 5.5,
     "beta_used": 0.8
@@ -439,7 +439,7 @@
     "positions": [],
     "total_short_pct": 0,
     "num_holders": 0,
-    "as_of": "2026-12-02",
+    "as_of": "2026-12-03",
     "source": "BaFin — Netto-Leerverkaufspositionen (öffentlich)"
   },
   "brokers": {},
