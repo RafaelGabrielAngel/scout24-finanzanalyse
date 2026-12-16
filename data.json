@@ -1,15 +1,15 @@
 {
   "_meta": {
-    "generated_at": "2026-12-15T03:36:54.384836Z",
+    "generated_at": "2026-12-16T02:57:06.456954Z",
     "ticker": "SDX.DE",
     "source": "FMP Free + yfinance + Google Trends"
   },
   "market": {
-    "price": 89.2,
-    "change_pct": 0.62,
+    "price": 88.6,
+    "change_pct": -0.67,
     "market_cap_bn": 0,
-    "year_high": 90.2,
-    "year_low": 88.9,
+    "year_high": 89.95,
+    "year_low": 87.85,
     "pe_ratio": 0
   },
   "profile": {
@@ -132,12 +132,12 @@
     {
       "name": "Rightmove",
       "ticker": "RMV.L",
-      "ev_ebitda": 14.3,
-      "pe_ratio": 19.3,
-      "fcf_yield": 4.86,
+      "ev_ebitda": 14.1,
+      "pe_ratio": 19.1,
+      "fcf_yield": 4.94,
       "ebitda_margin": 66.9,
       "rev_growth": 6.7,
-      "as_of": "2026-12-15",
+      "as_of": "2026-12-16",
       "source": "yfinance"
     },
     {
@@ -148,40 +148,40 @@
       "fcf_yield": 6.1,
       "ebitda_margin": 65.1,
       "rev_growth": -1.4,
-      "as_of": "2026-12-15",
+      "as_of": "2026-12-16",
       "source": "yfinance"
     },
     {
       "name": "REA Group",
       "ticker": "REA.AX",
-      "ev_ebitda": 20.6,
-      "pe_ratio": 31.4,
-      "fcf_yield": 2.46,
+      "ev_ebitda": 20.9,
+      "pe_ratio": 31.1,
+      "fcf_yield": 2.48,
       "ebitda_margin": 50.1,
       "rev_growth": 0,
-      "as_of": "2026-12-15",
+      "as_of": "2026-12-16",
       "source": "yfinance"
     },
     {
       "name": "Hemnet",
       "ticker": "HEM.ST",
-      "ev_ebitda": 10.0,
-      "pe_ratio": 13.2,
-      "fcf_yield": 7.32,
+      "ev_ebitda": 9.7,
+      "pe_ratio": 12.9,
+      "fcf_yield": 7.52,
       "ebitda_margin": 41.3,
       "rev_growth": -17.8,
-      "as_of": "2026-12-15",
+      "as_of": "2026-12-16",
       "source": "yfinance"
     },
     {
       "name": "Vend Marketplaces",
       "ticker": "VEND.OL",
-      "ev_ebitda": 22.9,
-      "pe_ratio": 23.7,
-      "fcf_yield": 5.5,
+      "ev_ebitda": 22.6,
+      "pe_ratio": 23.4,
+      "fcf_yield": 5.57,
       "ebitda_margin": 32.7,
       "rev_growth": 2.9,
-      "as_of": "2026-12-15",
+      "as_of": "2026-12-16",
       "source": "yfinance"
     },
     {
@@ -192,7 +192,7 @@
       "fcf_yield": 5.0,
       "ebitda_margin": 62.5,
       "rev_growth": -13.1,
-      "as_of": "2026-12-15",
+      "as_of": "2026-12-16",
       "source": "intern (kpis)",
       "is_subject": true
     }
@@ -202,231 +202,231 @@
     "series": [
       {
         "date": "2026-08-30",
-        "value": 90
-      },
-      {
-        "date": "2026-09-06",
-        "value": 100
-      },
-      {
-        "date": "2026-09-13",
-        "value": 88
-      },
-      {
-        "date": "2026-09-20",
-        "value": 97
-      },
-      {
-        "date": "2026-09-27",
-        "value": 93
-      },
-      {
-        "date": "2026-10-04",
-        "value": 96
-      },
-      {
-        "date": "2026-10-11",
-        "value": 99
-      },
-      {
-        "date": "2026-10-18",
-        "value": 94
-      },
-      {
-        "date": "2026-10-25",
-        "value": 95
-      },
-      {
-        "date": "2026-11-01",
-        "value": 95
-      },
-      {
-        "date": "2026-11-08",
-        "value": 98
-      },
-      {
-        "date": "2026-11-15",
-        "value": 91
-      },
-      {
-        "date": "2026-11-22",
-        "value": 86
-      },
-      {
-        "date": "2026-11-29",
         "value": 92
       },
       {
-        "date": "2026-12-06",
+        "date": "2026-09-06",
+        "value": 88
+      },
+      {
+        "date": "2026-09-13",
         "value": 91
       },
       {
+        "date": "2026-09-20",
+        "value": 100
+      },
+      {
+        "date": "2026-09-27",
+        "value": 98
+      },
+      {
+        "date": "2026-10-04",
+        "value": 97
+      },
+      {
+        "date": "2026-10-11",
+        "value": 98
+      },
+      {
+        "date": "2026-10-18",
+        "value": 95
+      },
+      {
+        "date": "2026-10-25",
+        "value": 93
+      },
+      {
+        "date": "2026-11-01",
+        "value": 100
+      },
+      {
+        "date": "2026-11-08",
+        "value": 95
+      },
+      {
+        "date": "2026-11-15",
+        "value": 96
+      },
+      {
+        "date": "2026-11-22",
+        "value": 97
+      },
+      {
+        "date": "2026-11-29",
+        "value": 99
+      },
+      {
+        "date": "2026-12-06",
+        "value": 98
+      },
+      {
         "date": "2026-12-13",
-        "value": 86
+        "value": 89
       }
     ],
     "competitor": [
       {
         "date": "2026-08-30",
-        "immoscout": 90,
-        "immowelt": 60
+        "immoscout": 92,
+        "immowelt": 62
       },
       {
         "date": "2026-09-06",
-        "immoscout": 100,
-        "immowelt": 55
+        "immoscout": 88,
+        "immowelt": 57
       },
       {
         "date": "2026-09-13",
-        "immoscout": 88,
-        "immowelt": 60
+        "immoscout": 91,
+        "immowelt": 62
       },
       {
         "date": "2026-09-20",
-        "immoscout": 97,
-        "immowelt": 59
+        "immoscout": 100,
+        "immowelt": 61
       },
       {
         "date": "2026-09-27",
+        "immoscout": 98,
+        "immowelt": 61
+      },
+      {
+        "date": "2026-10-04",
+        "immoscout": 97,
+        "immowelt": 61
+      },
+      {
+        "date": "2026-10-11",
+        "immoscout": 98,
+        "immowelt": 64
+      },
+      {
+        "date": "2026-10-18",
+        "immoscout": 95,
+        "immowelt": 61
+      },
+      {
+        "date": "2026-10-25",
         "immoscout": 93,
         "immowelt": 60
       },
       {
-        "date": "2026-10-04",
-        "immoscout": 96,
-        "immowelt": 63
-      },
-      {
-        "date": "2026-10-11",
-        "immoscout": 99,
-        "immowelt": 76
-      },
-      {
-        "date": "2026-10-18",
-        "immoscout": 94,
-        "immowelt": 59
-      },
-      {
-        "date": "2026-10-25",
-        "immoscout": 95,
-        "immowelt": 57
-      },
-      {
         "date": "2026-11-01",
-        "immoscout": 95,
-        "immowelt": 65
+        "immoscout": 100,
+        "immowelt": 62
       },
       {
         "date": "2026-11-08",
-        "immoscout": 98,
-        "immowelt": 59
+        "immoscout": 95,
+        "immowelt": 61
       },
       {
         "date": "2026-11-15",
-        "immoscout": 91,
-        "immowelt": 55
+        "immoscout": 96,
+        "immowelt": 57
       },
       {
         "date": "2026-11-22",
-        "immoscout": 86,
-        "immowelt": 51
-      },
-      {
-        "date": "2026-11-29",
-        "immoscout": 92,
+        "immoscout": 97,
         "immowelt": 53
       },
       {
+        "date": "2026-11-29",
+        "immoscout": 99,
+        "immowelt": 54
+      },
+      {
         "date": "2026-12-06",
-        "immoscout": 91,
-        "immowelt": 51
+        "immoscout": 98,
+        "immowelt": 52
       },
       {
         "date": "2026-12-13",
-        "immoscout": 86,
-        "immowelt": 48
+        "immoscout": 89,
+        "immowelt": 51
       }
     ],
     "ai_signal": [
       {
         "date": "2026-09-27",
-        "Wohnung KI": 41,
-        "Wohnung ChatGPT": 52
+        "Wohnung KI": 46,
+        "Wohnung ChatGPT": 56
       },
       {
         "date": "2026-10-04",
-        "Wohnung KI": 53,
-        "Wohnung ChatGPT": 54
+        "Wohnung KI": 57,
+        "Wohnung ChatGPT": 59
       },
       {
         "date": "2026-10-11",
-        "Wohnung KI": 51,
-        "Wohnung ChatGPT": 35
+        "Wohnung KI": 52,
+        "Wohnung ChatGPT": 38
       },
       {
         "date": "2026-10-18",
-        "Wohnung KI": 47,
-        "Wohnung ChatGPT": 43
+        "Wohnung KI": 48,
+        "Wohnung ChatGPT": 47
       },
       {
         "date": "2026-10-25",
         "Wohnung KI": 70,
-        "Wohnung ChatGPT": 49
+        "Wohnung ChatGPT": 64
       },
       {
         "date": "2026-11-01",
-        "Wohnung KI": 68,
-        "Wohnung ChatGPT": 32
+        "Wohnung KI": 73,
+        "Wohnung ChatGPT": 20
       },
       {
         "date": "2026-11-08",
-        "Wohnung KI": 40,
-        "Wohnung ChatGPT": 43
+        "Wohnung KI": 57,
+        "Wohnung ChatGPT": 42
       },
       {
         "date": "2026-11-15",
-        "Wohnung KI": 74,
+        "Wohnung KI": 79,
         "Wohnung ChatGPT": 33
       },
       {
         "date": "2026-11-22",
-        "Wohnung KI": 45,
-        "Wohnung ChatGPT": 32
+        "Wohnung KI": 51,
+        "Wohnung ChatGPT": 30
       },
       {
         "date": "2026-11-29",
-        "Wohnung KI": 31,
-        "Wohnung ChatGPT": 25
+        "Wohnung KI": 53,
+        "Wohnung ChatGPT": 19
       },
       {
         "date": "2026-12-06",
-        "Wohnung KI": 45,
-        "Wohnung ChatGPT": 34
+        "Wohnung KI": 48,
+        "Wohnung ChatGPT": 36
       },
       {
         "date": "2026-12-13",
         "Wohnung KI": 51,
-        "Wohnung ChatGPT": 33
+        "Wohnung ChatGPT": 36
       }
     ],
-    "trend_delta": 15.6,
+    "trend_delta": 18.6,
     "competitor_delta": {
-      "immoscout_delta": 15.6,
-      "immowelt_delta": -24.8
+      "immoscout_delta": 18.6,
+      "immowelt_delta": -26.1
     },
-    "ai_delta_Wohnung_KI": 0.6,
-    "ai_delta_Wohnung_ChatGPT": -45.1,
+    "ai_delta_Wohnung_KI": 6.8,
+    "ai_delta_Wohnung_ChatGPT": -51.6,
     "stale_fields": [],
     "stale_as_of": null,
-    "_fetched_at": "2026-12-15T03:36:37.235606Z"
+    "_fetched_at": "2026-12-16T02:56:45.303609Z"
   },
   "macro": {
     "ecb_deposit_rate": 2.5,
-    "bund_10y": 3.17,
+    "bund_10y": 3.16,
     "mortgage_rate_10y": 3.82,
     "wacc_floor": 7.7,
     "wacc_implied": 9.1,
-    "as_of": "2026-12-15",
+    "as_of": "2026-12-16",
     "source": "EZB + Bundesbank SDMX API",
     "erp_used": 5.5,
     "beta_used": 0.8
@@ -435,7 +435,7 @@
     "positions": [],
     "total_short_pct": 0,
     "num_holders": 0,
-    "as_of": "2026-12-15",
+    "as_of": "2026-12-16",
     "source": "BaFin — Netto-Leerverkaufspositionen (öffentlich)"
   },
   "brokers": {},
